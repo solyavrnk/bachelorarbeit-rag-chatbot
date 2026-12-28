@@ -1,0 +1,34 @@
+button[id^="quelle-"] {
+  flex-basis: 100%;
+  justify-content: flex-start;
+  font-size: 0.8rem;
+}
+
+button[id^="beispiel-"] {
+  flex-basis: 100%;
+  justify-content: flex-start;
+}
+
+span:has(> img[alt^="Avatar for"]) {
+  border-radius: 0;
+  overflow: visible;
+}
+
+img[alt^="Avatar for"] {
+  border-radius: 0;
+  object-fit: contain;
+}
+
+#chat-submit {
+  background-color: #3f7a38;
+  color: #ffffff;
+}
+
+#chat-submit:hover:not(:disabled) {
+  background-color: #33652d;   /* etwas dunkler beim Darüberfahren */
+}
+
+#chat-submit:disabled {
+  background-color: #3f7a38;
+  opacity: 0.5;                /* blasser, solange das Eingabefeld leer ist */
+}

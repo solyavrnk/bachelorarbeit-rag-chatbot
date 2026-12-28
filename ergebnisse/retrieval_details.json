@@ -1,0 +1,2787 @@
+{
+  "zusammenfassung": {
+    "gesamt": {
+      "n": 36,
+      "hit1": 0.8611111111111112,
+      "mrr": 0.9021164021164021,
+      "trefferquote": 0.9166666666666666,
+      "precision": 0.4886574074074074,
+      "recall": 0.774537037037037,
+      "chunks_im_mittel": 4.555555555555555
+    },
+    "nach_typ": {
+      "direkt": {
+        "n": 12,
+        "hit1": 0.75,
+        "mrr": 0.8035714285714285,
+        "trefferquote": 0.8333333333333334,
+        "precision": 0.45416666666666666,
+        "recall": 0.7374999999999999,
+        "chunks_im_mittel": 4.083333333333333
+      },
+      "vokabular": {
+        "n": 7,
+        "hit1": 0.8571428571428571,
+        "mrr": 0.9047619047619048,
+        "trefferquote": 0.8571428571428571,
+        "precision": 0.5892857142857143,
+        "recall": 0.7857142857142857,
+        "chunks_im_mittel": 2.5714285714285716
+      },
+      "situation": {
+        "n": 5,
+        "hit1": 1.0,
+        "mrr": 1.0,
+        "trefferquote": 1.0,
+        "precision": 0.5166666666666667,
+        "recall": 0.8166666666666667,
+        "chunks_im_mittel": 4.4
+      },
+      "meta": {
+        "n": 3,
+        "hit1": 0.6666666666666666,
+        "mrr": 0.8333333333333334,
+        "trefferquote": 1.0,
+        "precision": 0.33888888888888885,
+        "recall": 0.7166666666666667,
+        "chunks_im_mittel": 6.333333333333333
+      },
+      "mehrere_dokumente": {
+        "n": 3,
+        "hit1": 1.0,
+        "mrr": 1.0,
+        "trefferquote": 1.0,
+        "precision": 0.5416666666666666,
+        "recall": 0.7666666666666666,
+        "chunks_im_mittel": 8.0
+      },
+      "nummer": {
+        "n": 3,
+        "hit1": 1.0,
+        "mrr": 1.0,
+        "trefferquote": 1.0,
+        "precision": 0.18055555555555555,
+        "recall": 1.0,
+        "chunks_im_mittel": 7.333333333333333
+      },
+      "beispiel": {
+        "n": 2,
+        "hit1": 1.0,
+        "mrr": 1.0,
+        "trefferquote": 1.0,
+        "precision": 0.625,
+        "recall": 0.75,
+        "chunks_im_mittel": 4.0
+      },
+      "tabelle": {
+        "n": 1,
+        "hit1": 1.0,
+        "mrr": 1.0,
+        "trefferquote": 1.0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "chunks_im_mittel": 2.0
+      }
+    },
+    "unbeantwortbar": {
+      "n": 4,
+      "korrekt_abgelehnt": 2,
+      "fragen": [
+        {
+          "id": 37,
+          "typ": "unbeantwortbar_fremd",
+          "bester_score": 0.0001,
+          "korrekt_abgelehnt": true
+        },
+        {
+          "id": 38,
+          "typ": "unbeantwortbar_fremd",
+          "bester_score": 0.0003,
+          "korrekt_abgelehnt": true
+        },
+        {
+          "id": 39,
+          "typ": "unbeantwortbar_verwandt",
+          "bester_score": 0.0013,
+          "korrekt_abgelehnt": false
+        },
+        {
+          "id": 40,
+          "typ": "unbeantwortbar_verwandt",
+          "bester_score": 0.0137,
+          "korrekt_abgelehnt": false
+        }
+      ]
+    },
+    "nicht_unter_kandidaten": [
+      6
+    ]
+  },
+  "fragen": [
+    {
+      "id": 1,
+      "typ": "direkt",
+      "frage": "Welches Jahr nehmen wir als Basisjahr für die erste Treibhausgasbilanz und was hilft bei der Auswahl?",
+      "bester_score": 0.9975,
+      "anzahl_ausgewaehlt": 3,
+      "auswahl": [
+        {
+          "id": 130,
+          "score": 0.9975,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": true
+        },
+        {
+          "id": 129,
+          "score": 0.7921,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": false
+        },
+        {
+          "id": 131,
+          "score": 0.2627,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        130,
+        131
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 130,
+          "rang": 1,
+          "score": 0.9975,
+          "uebergeben": true
+        },
+        {
+          "id": 131,
+          "rang": 3,
+          "score": 0.2627,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 18.82
+    },
+    {
+      "id": 2,
+      "typ": "direkt",
+      "frage": "Worauf muss ich bei der Auswahl eines Anbieters für den CO2-Ausgleich achten?",
+      "bester_score": 0.9871,
+      "anzahl_ausgewaehlt": 3,
+      "auswahl": [
+        {
+          "id": 49,
+          "score": 0.9871,
+          "quelle": "Checkliste-Kompensation.pdf",
+          "abschnitt": "AUSWAHL DER ANBIETER",
+          "relevant": true
+        },
+        {
+          "id": 50,
+          "score": 0.6251,
+          "quelle": "Checkliste-Kompensation.pdf",
+          "abschnitt": "AUSWAHL DER PROJEKTE",
+          "relevant": false
+        },
+        {
+          "id": 46,
+          "score": 0.1798,
+          "quelle": "Checkliste-Kompensation.pdf",
+          "abschnitt": "Unvermeidbare CO2-Emissionen ausgleichen",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        49
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 49,
+          "rang": 1,
+          "score": 0.9871,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.24
+    },
+    {
+      "id": 3,
+      "typ": "direkt",
+      "frage": "Wie sparen wir bei der Personalgewinnung Papier und Reisen ein?",
+      "bester_score": 0.0829,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 63,
+          "score": 0.0829,
+          "quelle": "Checkliste-Personalmanagement.pdf",
+          "abschnitt": "RECRUITING",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        63
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 63,
+          "rang": 1,
+          "score": 0.0829,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 14.21
+    },
+    {
+      "id": 4,
+      "typ": "direkt",
+      "frage": "Wie finden wir heraus, wie unsere Beschäftigten zur Arbeit kommen?",
+      "bester_score": 0.2853,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 69,
+          "score": 0.2853,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "ZAHLEN, DATEN, FAKTEN",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        69
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 69,
+          "rang": 1,
+          "score": 0.2853,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 16.44
+    },
+    {
+      "id": 5,
+      "typ": "direkt",
+      "frage": "Wann ist im Nachhaltigkeitsbericht eine Beschreibung besser geeignet als eine Kennzahl?",
+      "bester_score": 0.9554,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 58,
+          "score": 0.9554,
+          "quelle": "Checkliste-Nachhaltigkeitsberichte.pdf",
+          "abschnitt": "DATEN SAMMELN",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        58
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 58,
+          "rang": 1,
+          "score": 0.9554,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 16.08
+    },
+    {
+      "id": 6,
+      "typ": "direkt",
+      "frage": "Wir sind ein Hotel mit 45 Beschäftigten und haben auf unserer Webseite angekündigt, den Energieverbrauch um 15 Prozent zu senken. Das haben wir nicht geschafft und eine geplante Investition wurde teurer als gedacht. Wie gehen wir damit  um?",
+      "bester_score": 0.0036,
+      "anzahl_ausgewaehlt": 3,
+      "auswahl": [
+        {
+          "id": 194,
+          "score": 0.0036,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": false
+        },
+        {
+          "id": 198,
+          "score": 0.0008,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 11] Evaluation der Klimaschutzziele",
+          "relevant": false
+        },
+        {
+          "id": 193,
+          "score": 0.0007,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        40
+      ],
+      "rang_erster_relevanter": null,
+      "hit1": 0,
+      "rr": 0.0,
+      "treffer": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant_unter_kandidaten": 0,
+      "relevante_chunks": [
+        {
+          "id": 40,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 17.27
+    },
+    {
+      "id": 7,
+      "typ": "direkt",
+      "frage": "Wer sollte im Klimateam unseres Betriebs vertreten sein?",
+      "bester_score": 0.6209,
+      "anzahl_ausgewaehlt": 4,
+      "auswahl": [
+        {
+          "id": 36,
+          "score": 0.6209,
+          "quelle": "Checkliste-Gruenes-Team.pdf",
+          "abschnitt": "VORGESETZTE",
+          "relevant": false
+        },
+        {
+          "id": 31,
+          "score": 0.3825,
+          "quelle": "Checkliste-Gruenes-Team.pdf",
+          "abschnitt": "Ein Grünes Team im Unternehmen etablieren",
+          "relevant": false
+        },
+        {
+          "id": 88,
+          "score": 0.3321,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 112,
+          "score": 0.1155,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 1] Vorbereitung: Aufgabenzuständigkeit & Kontextanalyse",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        32
+      ],
+      "rang_erster_relevanter": 7,
+      "hit1": 0,
+      "rr": 0.14285714285714285,
+      "treffer": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 32,
+          "rang": 7,
+          "score": 0.0711,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 13.26
+    },
+    {
+      "id": 8,
+      "typ": "direkt",
+      "frage": "Welche Zahlen aus unserem Betrieb brauche ich, um der Geschäftsführung ein Klimaschutzvorhaben vorzuschlagen?",
+      "bester_score": 0.8631,
+      "anzahl_ausgewaehlt": 5,
+      "auswahl": [
+        {
+          "id": 27,
+          "score": 0.8631,
+          "quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf",
+          "abschnitt": "ZAHLEN, DATEN, FAKTEN",
+          "relevant": true
+        },
+        {
+          "id": 29,
+          "score": 0.6475,
+          "quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf",
+          "abschnitt": "ZEIT UND BUDGET",
+          "relevant": false
+        },
+        {
+          "id": 89,
+          "score": 0.3945,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 24,
+          "score": 0.3726,
+          "quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf",
+          "abschnitt": "Geschäftsführung vom betrieblichen Klimaschutz überzeugen",
+          "relevant": false
+        },
+        {
+          "id": 26,
+          "score": 0.2224,
+          "quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf",
+          "abschnitt": "CHANCEN NUTZEN",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        27
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.2,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 27,
+          "rang": 1,
+          "score": 0.8631,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 15.74
+    },
+    {
+      "id": 9,
+      "typ": "direkt",
+      "frage": "Wir sind ein wachsendes Softwareunternehmen und setzen seit einem Jahr Klimaschutzmaßnahmen um. In dieser Zeit hat sich unsere Belegschaft verdoppelt. Woran sehen wir, ob die Maßnahmen wirken, und wie gehen wir dabei mit dem Wachstum um?",
+      "bester_score": 0.0473,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 173,
+          "score": 0.0473,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 9] Monitoringprozess aufbauen",
+          "relevant": true
+        },
+        {
+          "id": 181,
+          "score": 0.0284,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.5] EVALUATION",
+          "relevant": false
+        },
+        {
+          "id": 89,
+          "score": 0.0237,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 87,
+          "score": 0.0148,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 66,
+          "score": 0.0115,
+          "quelle": "Checkliste-Personalmanagement.pdf",
+          "abschnitt": "AUSTAUSCH & VERNETZUNG",
+          "relevant": false
+        },
+        {
+          "id": 29,
+          "score": 0.0108,
+          "quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf",
+          "abschnitt": "ZEIT UND BUDGET",
+          "relevant": false
+        },
+        {
+          "id": 156,
+          "score": 0.0108,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.4] KLIMASCHUTZMASSNAHMEN",
+          "relevant": false
+        },
+        {
+          "id": 98,
+          "score": 0.0101,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.1] VORTEILE DES BETRIEBLICHEN KLIMASCHUTZES",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        170,
+        171,
+        172,
+        173
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.125,
+      "recall": 0.25,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 170,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 171,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 172,
+          "rang": 9,
+          "score": 0.0083,
+          "uebergeben": false
+        },
+        {
+          "id": 173,
+          "rang": 1,
+          "score": 0.0473,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 18.35
+    },
+    {
+      "id": 10,
+      "typ": "direkt",
+      "frage": "Gibt es Förderprogramme zum Umweltschutz?",
+      "bester_score": 0.9995,
+      "anzahl_ausgewaehlt": 4,
+      "auswahl": [
+        {
+          "id": 324,
+          "score": 0.9995,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Fördermöglichkeiten",
+          "relevant": true
+        },
+        {
+          "id": 326,
+          "score": 0.8622,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Fördermöglichkeiten",
+          "relevant": false
+        },
+        {
+          "id": 272,
+          "score": 0.4126,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "1.3 Ressourcen zum Umweltschutz",
+          "relevant": false
+        },
+        {
+          "id": 295,
+          "score": 0.2101,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "3.4 Umweltschutz als Teil unserer Unternehmenskultur ttraktiv zu sein.",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        324
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 324,
+          "rang": 1,
+          "score": 0.9995,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 15.11
+    },
+    {
+      "id": 11,
+      "typ": "direkt",
+      "frage": "Wie führen wir eine Wesentlichkeitsanalyse für unsere Treibhausgasbilanz durch? Wen befragen wir, nach welchen Kriterien bewerten wir die Emissionskategorien, und was machen wir mit den Kategorien, die als nicht wesentlich gelten?",
+      "bester_score": 0.9991,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 133,
+          "score": 0.9991,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 134,
+          "score": 0.9526,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 135,
+          "score": 0.9153,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 132,
+          "score": 0.7633,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 137,
+          "score": 0.7073,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 4] Datenerhebung",
+          "relevant": false
+        },
+        {
+          "id": 140,
+          "score": 0.6768,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 4] Datenerhebung",
+          "relevant": false
+        },
+        {
+          "id": 159,
+          "score": 0.6058,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 6] Analyse von Reduktionspotenzialen",
+          "relevant": false
+        },
+        {
+          "id": 161,
+          "score": 0.5986,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 6] Analyse von Reduktionspotenzialen",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        132,
+        133,
+        134,
+        135
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 132,
+          "rang": 4,
+          "score": 0.7633,
+          "uebergeben": true
+        },
+        {
+          "id": 133,
+          "rang": 1,
+          "score": 0.9991,
+          "uebergeben": true
+        },
+        {
+          "id": 134,
+          "rang": 2,
+          "score": 0.9526,
+          "uebergeben": true
+        },
+        {
+          "id": 135,
+          "rang": 3,
+          "score": 0.9153,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 19.59
+    },
+    {
+      "id": 12,
+      "typ": "direkt",
+      "frage": "Wie geht es mit dem Klimamanagement weiter, nachdem wir alle Schritte einmal durchlaufen haben? Welche Schritte wiederholen sich in den Folgejahren, und wie viel Aufwand bedeutet das für uns?",
+      "bester_score": 0.9788,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 200,
+          "score": 0.9788,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.6] KONTINUIERLICHES KLIMAMANAGEMENT",
+          "relevant": false
+        },
+        {
+          "id": 201,
+          "score": 0.6711,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.6] KONTINUIERLICHES KLIMAMANAGEMENT",
+          "relevant": true
+        },
+        {
+          "id": 106,
+          "score": 0.6149,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.] IN 11 SCHRITTEN ZUM KLIMAMANAGEMENT",
+          "relevant": false
+        },
+        {
+          "id": 91,
+          "score": 0.5557,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 205,
+          "score": 0.5511,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.6] KONTINUIERLICHES KLIMAMANAGEMENT",
+          "relevant": true
+        },
+        {
+          "id": 110,
+          "score": 0.4534,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.1] KLIMAMANAGEMENT IM UNTERNEHMEN",
+          "relevant": false
+        },
+        {
+          "id": 202,
+          "score": 0.3284,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.6] KONTINUIERLICHES KLIMAMANAGEMENT",
+          "relevant": true
+        },
+        {
+          "id": 83,
+          "score": 0.2607,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[2.] INHALT",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "rang_erster_relevanter": 2,
+      "hit1": 0,
+      "rr": 0.5,
+      "treffer": 1,
+      "precision": 0.375,
+      "recall": 0.6,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 201,
+          "rang": 2,
+          "score": 0.6711,
+          "uebergeben": true
+        },
+        {
+          "id": 202,
+          "rang": 7,
+          "score": 0.3284,
+          "uebergeben": true
+        },
+        {
+          "id": 203,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 204,
+          "rang": 17,
+          "score": 0.0735,
+          "uebergeben": false
+        },
+        {
+          "id": 205,
+          "rang": 5,
+          "score": 0.5511,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 18.21
+    },
+    {
+      "id": 13,
+      "typ": "vokabular",
+      "frage": "Nach welchen Kriterien legen wir fest, ob Beschäftigte auf Dienstreisen Bahn, Flugzeug oder Auto nutzen?",
+      "bester_score": 0.0485,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 11,
+          "score": 0.0485,
+          "quelle": "230505_Checkliste-Reiserichtlinie-1.pdf",
+          "abschnitt": "WAHL DES TRANSPORTMITTELS",
+          "relevant": true
+        },
+        {
+          "id": 69,
+          "score": 0.0379,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "ZAHLEN, DATEN, FAKTEN",
+          "relevant": false
+        },
+        {
+          "id": 12,
+          "score": 0.0322,
+          "quelle": "230505_Checkliste-Reiserichtlinie-1.pdf",
+          "abschnitt": "WAHL DES TRANSPORTMITTELS",
+          "relevant": false
+        },
+        {
+          "id": 70,
+          "score": 0.0186,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "KLIMASCHUTZZIELE",
+          "relevant": false
+        },
+        {
+          "id": 291,
+          "score": 0.0173,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "3.2 Umweltbewusstes Vorbildverhalten",
+          "relevant": false
+        },
+        {
+          "id": 13,
+          "score": 0.0119,
+          "quelle": "230505_Checkliste-Reiserichtlinie-1.pdf",
+          "abschnitt": "ÜBERNACHTUNGEN",
+          "relevant": false
+        },
+        {
+          "id": 72,
+          "score": 0.0087,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "BETEILIGUNG FÖRDERN",
+          "relevant": false
+        },
+        {
+          "id": 71,
+          "score": 0.0077,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "INFORMIEREN",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        11
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.125,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 11,
+          "rang": 1,
+          "score": 0.0485,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.12
+    },
+    {
+      "id": 14,
+      "typ": "vokabular",
+      "frage": "Welche Maßnahmen senken den Energiebedarf unseres Bürogebäudes und der Heizung?",
+      "bester_score": 0.2067,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 270,
+          "score": 0.2067,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "1.2 Umweltschutz und Betriebsprozesse (Strategie nach innen)",
+          "relevant": true
+        },
+        {
+          "id": 302,
+          "score": 0.129,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.3 Umweltfreundliche Arbeitsstätte",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        270,
+        302
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 270,
+          "rang": 1,
+          "score": 0.2067,
+          "uebergeben": true
+        },
+        {
+          "id": 302,
+          "rang": 2,
+          "score": 0.129,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 16.57
+    },
+    {
+      "id": 15,
+      "typ": "vokabular",
+      "frage": "Welche Berliner Stelle berät uns kostenlos zur Umstellung auf einen Elektro-Fuhrpark und zur Ladeinfrastruktur?",
+      "bester_score": 0.8782,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 421,
+          "score": 0.8782,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "Berliner Agentur für Elektromobilität eMO",
+          "relevant": true
+        },
+        {
+          "id": 420,
+          "score": 0.4155,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "Berliner Agentur für Elektromobilität eMO",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        421
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 421,
+          "rang": 1,
+          "score": 0.8782,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 15.73
+    },
+    {
+      "id": 16,
+      "typ": "vokabular",
+      "frage": "Wie können wir auf dem Firmengelände und an den Gebäuden etwas für die Artenvielfalt tun?",
+      "bester_score": 0.5865,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 274,
+          "score": 0.5865,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "1.4 Sichtbarer Einsatz für den Umweltschutz",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        274,
+        302
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 274,
+          "rang": 1,
+          "score": 0.5865,
+          "uebergeben": true
+        },
+        {
+          "id": 302,
+          "rang": 2,
+          "score": 0.0492,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 16.46
+    },
+    {
+      "id": 17,
+      "typ": "vokabular",
+      "frage": "Müssen die Ordner aus der Cloud lokal auf unseren Rechnern gespeichert sein?",
+      "bester_score": 0.3666,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 4,
+          "score": 0.3666,
+          "quelle": "02_Checkliste-Datenmuell.pdf",
+          "abschnitt": "CLOUD-SERVICES",
+          "relevant": false
+        },
+        {
+          "id": 6,
+          "score": 0.0641,
+          "quelle": "02_Checkliste-Datenmuell.pdf",
+          "abschnitt": "NETZLAUFWERKE & PC-SPEICHER",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        5
+      ],
+      "rang_erster_relevanter": 3,
+      "hit1": 0,
+      "rr": 0.3333333333333333,
+      "treffer": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 5,
+          "rang": 3,
+          "score": 0.0153,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 17.09
+    },
+    {
+      "id": 18,
+      "typ": "vokabular",
+      "frage": "Wir möchten unsere restlichen Emissionen über ein Projekt im Ausland ausgleichen. Welche Anforderungen sollte so ein Projekt erfüllen?",
+      "bester_score": 0.3265,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 50,
+          "score": 0.3265,
+          "quelle": "Checkliste-Kompensation.pdf",
+          "abschnitt": "AUSWAHL DER PROJEKTE",
+          "relevant": true
+        },
+        {
+          "id": 49,
+          "score": 0.0913,
+          "quelle": "Checkliste-Kompensation.pdf",
+          "abschnitt": "AUSWAHL DER ANBIETER",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        50
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 50,
+          "rang": 1,
+          "score": 0.3265,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 20.37
+    },
+    {
+      "id": 19,
+      "typ": "vokabular",
+      "frage": "Mit welchen Kosten für CO2 müssen Unternehmen künftig rechnen?",
+      "bester_score": 0.635,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 97,
+          "score": 0.635,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.1] VORTEILE DES BETRIEBLICHEN KLIMASCHUTZES",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        97
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 97,
+          "rang": 1,
+          "score": 0.635,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.23
+    },
+    {
+      "id": 20,
+      "typ": "situation",
+      "frage": "Wir führen einen Malereibetrieb mit 15 Beschäftigten, betreiben sechs Transporter und kaufen Farben sowie Material bei mehreren Großhändlern ein. Wir möchten erstmals unsere Treibhausgasemissionen bilanzieren und fragen uns, ob wir die vorgelagerten Emissionen der eingekauften Produkte von Beginn an erfassen müssen. Wie sollten wir vorgehen?",
+      "bester_score": 0.822,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 132,
+          "score": 0.822,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 137,
+          "score": 0.6893,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 4] Datenerhebung",
+          "relevant": false
+        },
+        {
+          "id": 131,
+          "score": 0.6653,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": false
+        },
+        {
+          "id": 130,
+          "score": 0.5848,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": false
+        },
+        {
+          "id": 129,
+          "score": 0.5729,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 2] Rahmen & Basisjahr festlegen",
+          "relevant": true
+        },
+        {
+          "id": 133,
+          "score": 0.5663,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 3] Wesentlichkeitsanalyse",
+          "relevant": true
+        },
+        {
+          "id": 141,
+          "score": 0.556,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 4] Datenerhebung",
+          "relevant": false
+        },
+        {
+          "id": 121,
+          "score": 0.4897,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[5.2] TREIBHAUSGASBILANZ",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        129,
+        132,
+        133
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.375,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 3,
+      "relevante_chunks": [
+        {
+          "id": 129,
+          "rang": 5,
+          "score": 0.5729,
+          "uebergeben": true
+        },
+        {
+          "id": 132,
+          "rang": 1,
+          "score": 0.822,
+          "uebergeben": true
+        },
+        {
+          "id": 133,
+          "rang": 6,
+          "score": 0.5663,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 22.91
+    },
+    {
+      "id": 21,
+      "typ": "situation",
+      "frage": "Wir betreiben einen Metallbetrieb mit 40 Beschäftigten und beliefern ein Großunternehmen, das von uns einen Nachweis über die Beachtung von Sorgfaltspflichten in der Lieferkette verlangt. Wir wissen nicht, ob wir selbst vom Lieferkettengesetz erfasst sind und wie wir die Einhaltung belegen können. Wie sollten wir vorgehen?",
+      "bester_score": 0.9416,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 383,
+          "score": 0.9416,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "1.3 Risiken in der Lieferkette ermitteln",
+          "relevant": true
+        },
+        {
+          "id": 381,
+          "score": 0.92,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "1.3 Risiken in der Lieferkette ermitteln",
+          "relevant": true
+        },
+        {
+          "id": 386,
+          "score": 0.9004,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "2.1 Präventions- und Abhilfemaßnahmen sowie Verbesserungsprozesse zu den Sorgfaltspflichten* im eigenen Betrieb organisieren",
+          "relevant": true
+        },
+        {
+          "id": 350,
+          "score": 0.8374,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 388,
+          "score": 0.8127,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "2.2 Angemessene Präventions- und Abhilfemaßnahmen sowie Verbesserungsprozess der eigenen Lieferkette organisieren",
+          "relevant": false
+        },
+        {
+          "id": 351,
+          "score": 0.8019,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 380,
+          "score": 0.6352,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "1.2 Zuständigkeiten für Sorgfaltspflichten",
+          "relevant": false
+        },
+        {
+          "id": 379,
+          "score": 0.5864,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "1.2 Zuständigkeiten für Sorgfaltspflichten",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        381,
+        383,
+        386,
+        387
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.375,
+      "recall": 0.75,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 381,
+          "rang": 2,
+          "score": 0.92,
+          "uebergeben": true
+        },
+        {
+          "id": 383,
+          "rang": 1,
+          "score": 0.9416,
+          "uebergeben": true
+        },
+        {
+          "id": 386,
+          "rang": 3,
+          "score": 0.9004,
+          "uebergeben": true
+        },
+        {
+          "id": 387,
+          "rang": 11,
+          "score": 0.5185,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 20.21
+    },
+    {
+      "id": 22,
+      "typ": "situation",
+      "frage": "Wir sind eine Eventagentur in Berlin mit neun Beschäftigten und möchten zunächst eine öffentliche Selbstverpflichtung zum nachhaltigen Wirtschaften eingehen. Welches Angebot passt dazu und was erhalten wir als Einführung?",
+      "bester_score": 0.5895,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 430,
+          "score": 0.5895,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "visitBerlin – „Sustainable Berlin Commitment“ für die Veranstaltungs- und Tourismusbranche",
+          "relevant": true
+        },
+        {
+          "id": 411,
+          "score": 0.2547,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "nawi.berlin",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        430
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 430,
+          "rang": 1,
+          "score": 0.5895,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.4
+    },
+    {
+      "id": 23,
+      "typ": "situation",
+      "frage": "Für unsere beiden Lagerstandorte haben wir Hitze und Starkregen bereits als Risiken bewertet und Anpassungsziele beschlossen. Wie halten wir jetzt fest, wer welche Vorkehrungen bis wann umsetzt?",
+      "bester_score": 0.1829,
+      "anzahl_ausgewaehlt": 3,
+      "auswahl": [
+        {
+          "id": 21,
+          "score": 0.1829,
+          "quelle": "Checkliste-Anpassung-an-Klimawandel.pdf",
+          "abschnitt": "PLANUNG ANPASSUNGSMASSNAHMEN",
+          "relevant": true
+        },
+        {
+          "id": 168,
+          "score": 0.1244,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 8] Planung der Klimaschutzmaßnahmen",
+          "relevant": false
+        },
+        {
+          "id": 19,
+          "score": 0.0454,
+          "quelle": "Checkliste-Anpassung-an-Klimawandel.pdf",
+          "abschnitt": "RISIKOANALYSE",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        21
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 21,
+          "rang": 1,
+          "score": 0.1829,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 19.72
+    },
+    {
+      "id": 24,
+      "typ": "situation",
+      "frage": "Für unsere erste CO2-Bilanz haben wir für die Produktion genaue Zählerstände, für zugekaufte Leistungen aber nur grobe Schätzwerte. Welche Daten sind uns lieber, und wo lohnt sich zusätzlicher Aufwand für genauere Werte besonders?",
+      "bester_score": 0.4903,
+      "anzahl_ausgewaehlt": 1,
+      "auswahl": [
+        {
+          "id": 140,
+          "score": 0.4903,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 4] Datenerhebung",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        139,
+        140,
+        141
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "relevant_unter_kandidaten": 3,
+      "relevante_chunks": [
+        {
+          "id": 139,
+          "rang": 3,
+          "score": 0.0326,
+          "uebergeben": false
+        },
+        {
+          "id": 140,
+          "rang": 1,
+          "score": 0.4903,
+          "uebergeben": true
+        },
+        {
+          "id": 141,
+          "rang": 6,
+          "score": 0.0116,
+          "uebergeben": false
+        }
+      ],
+      "dauer_s": 20.67
+    },
+    {
+      "id": 25,
+      "typ": "meta",
+      "frage": "Wie arbeite ich Schritt für Schritt mit dem Check zum betrieblichen Umweltschutz? Was ist in den drei Schritten jeweils zu tun, und wie lange dauert die Bearbeitung?",
+      "bester_score": 0.9895,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 245,
+          "score": 0.9895,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Wie können Sie den Check nutzen?",
+          "relevant": true
+        },
+        {
+          "id": 367,
+          "score": 0.9004,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Wie kann mit dem Check gearbeitet werden?",
+          "relevant": false
+        },
+        {
+          "id": 241,
+          "score": 0.748,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Der OM-Check „Betrieblicher Umweltschutz“ (OM-Praxis A-3.6)",
+          "relevant": false
+        },
+        {
+          "id": 253,
+          "score": 0.6979,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Die OM-Praxisstandards/-Checks zur Selbstbewertung",
+          "relevant": false
+        },
+        {
+          "id": 258,
+          "score": 0.6939,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Starthilfe: Mit welchem Thema des Checks beginnen?",
+          "relevant": false
+        },
+        {
+          "id": 240,
+          "score": 0.6419,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Der OM-Check „Betrieblicher Umweltschutz“ (OM-Praxis A-3.6)",
+          "relevant": false
+        },
+        {
+          "id": 232,
+          "score": 0.6382,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Inhalt",
+          "relevant": false
+        },
+        {
+          "id": 249,
+          "score": 0.5855,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Wie können Sie den Check nutzen?",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        245,
+        246,
+        247,
+        248,
+        249
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.25,
+      "recall": 0.4,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 245,
+          "rang": 1,
+          "score": 0.9895,
+          "uebergeben": true
+        },
+        {
+          "id": 246,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 247,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 248,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 249,
+          "rang": 8,
+          "score": 0.5855,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.04
+    },
+    {
+      "id": 26,
+      "typ": "meta",
+      "frage": "Wie lange dauert es, den Check zur fairen Lieferkette durchzuarbeiten?",
+      "bester_score": 0.3208,
+      "anzahl_ausgewaehlt": 6,
+      "auswahl": [
+        {
+          "id": 372,
+          "score": 0.3208,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Wie kann mit dem Check gearbeitet werden?",
+          "relevant": false
+        },
+        {
+          "id": 367,
+          "score": 0.274,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Wie kann mit dem Check gearbeitet werden?",
+          "relevant": true
+        },
+        {
+          "id": 371,
+          "score": 0.1718,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Wie kann mit dem Check gearbeitet werden?",
+          "relevant": false
+        },
+        {
+          "id": 360,
+          "score": 0.1479,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 359,
+          "score": 0.0746,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 355,
+          "score": 0.0706,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        367
+      ],
+      "rang_erster_relevanter": 2,
+      "hit1": 0,
+      "rr": 0.5,
+      "treffer": 1,
+      "precision": 0.16666666666666666,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 367,
+          "rang": 2,
+          "score": 0.274,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.22
+    },
+    {
+      "id": 27,
+      "typ": "meta",
+      "frage": "Wie lässt sich der Leitfaden zum Klimamanagement auf mehrere Workshops aufteilen, und wie viel Zeit sollten wir insgesamt einplanen?",
+      "bester_score": 0.9832,
+      "anzahl_ausgewaehlt": 5,
+      "auswahl": [
+        {
+          "id": 93,
+          "score": 0.9832,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.3] IM WORKSHOPFORMAT ZUM KLIMAMANAGEMENT",
+          "relevant": true
+        },
+        {
+          "id": 104,
+          "score": 0.8688,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.3] BEGLEITUNG DER UNTERNEHMEN",
+          "relevant": true
+        },
+        {
+          "id": 103,
+          "score": 0.6554,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.3] BEGLEITUNG DER UNTERNEHMEN",
+          "relevant": true
+        },
+        {
+          "id": 80,
+          "score": 0.4311,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[1.] VORWORT",
+          "relevant": false
+        },
+        {
+          "id": 91,
+          "score": 0.2854,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        93,
+        94,
+        103,
+        104
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.6,
+      "recall": 0.75,
+      "relevant_unter_kandidaten": 3,
+      "relevante_chunks": [
+        {
+          "id": 93,
+          "rang": 1,
+          "score": 0.9832,
+          "uebergeben": true
+        },
+        {
+          "id": 94,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 103,
+          "rang": 3,
+          "score": 0.6554,
+          "uebergeben": true
+        },
+        {
+          "id": 104,
+          "rang": 2,
+          "score": 0.8688,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 16.07
+    },
+    {
+      "id": 28,
+      "typ": "mehrere_dokumente",
+      "frage": "Wir sind ein kleines Unternehmen und möchten freiwillig einen Nachhaltigkeitsbericht erstellen. Welche Standards gibt es, was ist speziell für kleine und mittlere Unternehmen gedacht, und welche kostenlose Unterstützung gibt es beim Erstellen des Berichts?",
+      "bester_score": 0.985,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 433,
+          "score": 0.985,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "Deutsche Nachhaltigkeitskodex",
+          "relevant": true
+        },
+        {
+          "id": 225,
+          "score": 0.9654,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG",
+          "relevant": true
+        },
+        {
+          "id": 224,
+          "score": 0.9561,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG",
+          "relevant": true
+        },
+        {
+          "id": 221,
+          "score": 0.8234,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG",
+          "relevant": true
+        },
+        {
+          "id": 226,
+          "score": 0.6086,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG",
+          "relevant": false
+        },
+        {
+          "id": 214,
+          "score": 0.4149,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.1] INTERNE & EXTERNE KOMMUNIKATION",
+          "relevant": false
+        },
+        {
+          "id": 222,
+          "score": 0.3866,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG",
+          "relevant": true
+        },
+        {
+          "id": 215,
+          "score": 0.3231,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.1] INTERNE & EXTERNE KOMMUNIKATION",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        433
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.625,
+      "recall": 0.8333333333333334,
+      "relevant_unter_kandidaten": 6,
+      "relevante_chunks": [
+        {
+          "id": 221,
+          "rang": 4,
+          "score": 0.8234,
+          "uebergeben": true
+        },
+        {
+          "id": 222,
+          "rang": 7,
+          "score": 0.3866,
+          "uebergeben": true
+        },
+        {
+          "id": 223,
+          "rang": 9,
+          "score": 0.2148,
+          "uebergeben": false
+        },
+        {
+          "id": 224,
+          "rang": 3,
+          "score": 0.9561,
+          "uebergeben": true
+        },
+        {
+          "id": 225,
+          "rang": 2,
+          "score": 0.9654,
+          "uebergeben": true
+        },
+        {
+          "id": 433,
+          "rang": 1,
+          "score": 0.985,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.16
+    },
+    {
+      "id": 29,
+      "typ": "mehrere_dokumente",
+      "frage": "Wer sollte in unserem Unternehmen für den Klimaschutz zuständig sein? Wie legen wir Rollen und Aufgaben fest, und wie verankern wir diese in Stellenbeschreibungen und Arbeitsanweisungen?",
+      "bester_score": 0.9851,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 112,
+          "score": 0.9851,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 1] Vorbereitung: Aufgabenzuständigkeit & Kontextanalyse",
+          "relevant": true
+        },
+        {
+          "id": 298,
+          "score": 0.6284,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.1 Verantwortungsbereiche und Arbeitsanweisungen mit integriertem Umweltschutz",
+          "relevant": true
+        },
+        {
+          "id": 113,
+          "score": 0.539,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 1] Vorbereitung: Aufgabenzuständigkeit & Kontextanalyse",
+          "relevant": false
+        },
+        {
+          "id": 92,
+          "score": 0.4751,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": true
+        },
+        {
+          "id": 88,
+          "score": 0.4394,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": true
+        },
+        {
+          "id": 87,
+          "score": 0.3365,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[3.1] BEVOR ES LOSGEHT",
+          "relevant": false
+        },
+        {
+          "id": 206,
+          "score": 0.2527,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.] KOMMUNIKATION & BERICHTERSTATTUNG",
+          "relevant": false
+        },
+        {
+          "id": 77,
+          "score": 0.2024,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[1.] VORWORT",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        34,
+        88,
+        92,
+        112,
+        298
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 0.8,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 34,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 88,
+          "rang": 5,
+          "score": 0.4394,
+          "uebergeben": true
+        },
+        {
+          "id": 92,
+          "rang": 4,
+          "score": 0.4751,
+          "uebergeben": true
+        },
+        {
+          "id": 112,
+          "rang": 1,
+          "score": 0.9851,
+          "uebergeben": true
+        },
+        {
+          "id": 298,
+          "rang": 2,
+          "score": 0.6284,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.02
+    },
+    {
+      "id": 30,
+      "typ": "mehrere_dokumente",
+      "frage": "Wie können wir unsere Beschäftigten über unsere Klimaschutzziele und bisherigen Fortschritte informieren? Welche Kanäle und Maßnahmen eignen sich dafür?",
+      "bester_score": 0.9834,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 64,
+          "score": 0.9834,
+          "quelle": "Checkliste-Personalmanagement.pdf",
+          "abschnitt": "TRANSPARENZ",
+          "relevant": true
+        },
+        {
+          "id": 41,
+          "score": 0.9634,
+          "quelle": "Checkliste-Klimaschutz-kommunizieren.pdf",
+          "abschnitt": "KOMMUNIKATIONSKANÄLE",
+          "relevant": true
+        },
+        {
+          "id": 211,
+          "score": 0.96,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.1] INTERNE & EXTERNE KOMMUNIKATION",
+          "relevant": true
+        },
+        {
+          "id": 206,
+          "score": 0.6885,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.] KOMMUNIKATION & BERICHTERSTATTUNG",
+          "relevant": false
+        },
+        {
+          "id": 75,
+          "score": 0.6551,
+          "quelle": "Checklists-Pendeln-Mitarbeitende.pdf",
+          "abschnitt": "KOMMUNIKATION",
+          "relevant": false
+        },
+        {
+          "id": 209,
+          "score": 0.5393,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.1] INTERNE & EXTERNE KOMMUNIKATION",
+          "relevant": true
+        },
+        {
+          "id": 212,
+          "score": 0.5174,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[6.1] INTERNE & EXTERNE KOMMUNIKATION",
+          "relevant": false
+        },
+        {
+          "id": 66,
+          "score": 0.3842,
+          "quelle": "Checkliste-Personalmanagement.pdf",
+          "abschnitt": "AUSTAUSCH & VERNETZUNG",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        41,
+        64,
+        208,
+        209,
+        210,
+        211
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 41,
+          "rang": 2,
+          "score": 0.9634,
+          "uebergeben": true
+        },
+        {
+          "id": 64,
+          "rang": 1,
+          "score": 0.9834,
+          "uebergeben": true
+        },
+        {
+          "id": 208,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 209,
+          "rang": 6,
+          "score": 0.5393,
+          "uebergeben": true
+        },
+        {
+          "id": 210,
+          "rang": null,
+          "score": null,
+          "uebergeben": false
+        },
+        {
+          "id": 211,
+          "rang": 3,
+          "score": 0.96,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 14.87
+    },
+    {
+      "id": 31,
+      "typ": "nummer",
+      "frage": "Auf welche Nachweise soll ich laut Punkt 4.2 im Check zum betrieblichen Umweltschutz bei externen Beauftragten achten?",
+      "bester_score": 0.7811,
+      "anzahl_ausgewaehlt": 6,
+      "auswahl": [
+        {
+          "id": 301,
+          "score": 0.7811,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.2 Kompetenzen zum Umweltschutz absichern",
+          "relevant": true
+        },
+        {
+          "id": 299,
+          "score": 0.4645,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.2 Kompetenzen zum Umweltschutz absichern",
+          "relevant": false
+        },
+        {
+          "id": 300,
+          "score": 0.3887,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.2 Kompetenzen zum Umweltschutz absichern",
+          "relevant": false
+        },
+        {
+          "id": 249,
+          "score": 0.322,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Wie können Sie den Check nutzen?",
+          "relevant": false
+        },
+        {
+          "id": 315,
+          "score": 0.3059,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "5.3 Umweltorientierte Beschaffung und Lieferketten",
+          "relevant": false
+        },
+        {
+          "id": 316,
+          "score": 0.2864,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "5.3 Umweltorientierte Beschaffung und Lieferketten",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        301
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.16666666666666666,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 301,
+          "rang": 1,
+          "score": 0.7811,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 16.35
+    },
+    {
+      "id": 32,
+      "typ": "nummer",
+      "frage": "Im Check zur fairen Lieferkette geht es unter Punkt 3.4 um kritische Geschäftspartner. Wie sollen wir mit solchen Geschäftspartnern umgehen?",
+      "bester_score": 0.7538,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 398,
+          "score": 0.7538,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "3.4 Menschenrechte bei Geschäftspartnern",
+          "relevant": true
+        },
+        {
+          "id": 355,
+          "score": 0.2364,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 372,
+          "score": 0.2153,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Wie kann mit dem Check gearbeitet werden?",
+          "relevant": false
+        },
+        {
+          "id": 390,
+          "score": 0.1417,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "2.2 Angemessene Präventions- und Abhilfemaßnahmen sowie Verbesserungsprozess der eigenen Lieferkette organisieren",
+          "relevant": false
+        },
+        {
+          "id": 351,
+          "score": 0.1307,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        },
+        {
+          "id": 399,
+          "score": 0.1286,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "3.4 Menschenrechte bei Geschäftspartnern",
+          "relevant": true
+        },
+        {
+          "id": 392,
+          "score": 0.1258,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "2.3 Beschwerdeverfahren",
+          "relevant": false
+        },
+        {
+          "id": 356,
+          "score": 0.1209,
+          "quelle": "check_faire_lieferkette_A_3_7_web.pdf",
+          "abschnitt": "Der OM-Check „Faire Lieferkette“ (OM-Praxis A-3.7)",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        398,
+        399
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.25,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 398,
+          "rang": 1,
+          "score": 0.7538,
+          "uebergeben": true
+        },
+        {
+          "id": 399,
+          "rang": 6,
+          "score": 0.1286,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.68
+    },
+    {
+      "id": 33,
+      "typ": "nummer",
+      "frage": "Welche Formen der Instandhaltung werden unter Punkt 6.1 im Check zum betrieblichen Umweltschutz unterschieden?",
+      "bester_score": 0.954,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 319,
+          "score": 0.954,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "6.1 Instandhaltung und Wartung",
+          "relevant": true
+        },
+        {
+          "id": 318,
+          "score": 0.8024,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "6.1 Instandhaltung und Wartung",
+          "relevant": false
+        },
+        {
+          "id": 260,
+          "score": 0.5524,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Starthilfe: Mit welchem Thema des Checks beginnen?",
+          "relevant": false
+        },
+        {
+          "id": 322,
+          "score": 0.4583,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "6.2 Verbesserungsprozesse und Umweltschutz",
+          "relevant": false
+        },
+        {
+          "id": 317,
+          "score": 0.3156,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "6 Umweltschutz in Instandhaltung und Verbesserung",
+          "relevant": false
+        },
+        {
+          "id": 238,
+          "score": 0.2696,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Der OM-Check „Betrieblicher Umweltschutz“ (OM-Praxis A-3.6)",
+          "relevant": false
+        },
+        {
+          "id": 321,
+          "score": 0.2304,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "6.2 Verbesserungsprozesse und Umweltschutz",
+          "relevant": false
+        },
+        {
+          "id": 240,
+          "score": 0.2249,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Der OM-Check „Betrieblicher Umweltschutz“ (OM-Praxis A-3.6)",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        319
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.125,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 1,
+      "relevante_chunks": [
+        {
+          "id": 319,
+          "rang": 1,
+          "score": 0.954,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 17.08
+    },
+    {
+      "id": 34,
+      "typ": "beispiel",
+      "frage": "Wir sind ein Verpackungshersteller und haben in unserer Produktionshalle die Beleuchtung auf LED umgestellt. Gleichzeitig laufen aber auch weniger Maschinenstunden. Wie können wir die jährliche CO2-Einsparung durch die neuen Leuchten abschätzen?",
+      "bester_score": 0.4488,
+      "anzahl_ausgewaehlt": 4,
+      "auswahl": [
+        {
+          "id": 193,
+          "score": 0.4488,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": true
+        },
+        {
+          "id": 192,
+          "score": 0.3155,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": true
+        },
+        {
+          "id": 191,
+          "score": 0.3049,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": true
+        },
+        {
+          "id": 194,
+          "score": 0.0883,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        191,
+        192,
+        193,
+        194
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 1.0,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 191,
+          "rang": 3,
+          "score": 0.3049,
+          "uebergeben": true
+        },
+        {
+          "id": 192,
+          "rang": 2,
+          "score": 0.3155,
+          "uebergeben": true
+        },
+        {
+          "id": 193,
+          "rang": 1,
+          "score": 0.4488,
+          "uebergeben": true
+        },
+        {
+          "id": 194,
+          "rang": 4,
+          "score": 0.0883,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 21.55
+    },
+    {
+      "id": 35,
+      "typ": "beispiel",
+      "frage": "Im Leitfaden gibt es ein Beispiel, in dem unter anderem Ökostrom, eine eigene Solaranlage und das Beheben von Druckluft-Leckagen bewertet werden. Wir erwägen dieselben Maßnahmen. Können wir die dortige Reihenfolge einfach übernehmen?",
+      "bester_score": 0.6398,
+      "anzahl_ausgewaehlt": 4,
+      "auswahl": [
+        {
+          "id": 166,
+          "score": 0.6398,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 7] Ableitung von Klimaschutzmaßnahmen",
+          "relevant": true
+        },
+        {
+          "id": 194,
+          "score": 0.5242,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": false
+        },
+        {
+          "id": 335,
+          "score": 0.3221,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Beispiele für weiterführende Praxistipps und Tools zu einzelnen Umweltthemen",
+          "relevant": false
+        },
+        {
+          "id": 102,
+          "score": 0.1136,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.2] BEGINN DER ZUSAMMENARBEIT MIT UNTERNEHMEN",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        164,
+        166
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 0.25,
+      "recall": 0.5,
+      "relevant_unter_kandidaten": 2,
+      "relevante_chunks": [
+        {
+          "id": 164,
+          "rang": 5,
+          "score": 0.0882,
+          "uebergeben": false
+        },
+        {
+          "id": 166,
+          "rang": 1,
+          "score": 0.6398,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 19.57
+    },
+    {
+      "id": 36,
+      "typ": "tabelle",
+      "frage": "Gibt es in Berlin Bündnisse, denen sich Unternehmen anschließen können?",
+      "bester_score": 0.9595,
+      "anzahl_ausgewaehlt": 2,
+      "auswahl": [
+        {
+          "id": 431,
+          "score": 0.9595,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "Aktionsbündnis Fairer Handel",
+          "relevant": true
+        },
+        {
+          "id": 409,
+          "score": 0.3206,
+          "quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf",
+          "abschnitt": "Übersicht",
+          "relevant": true
+        }
+      ],
+      "beantwortbar": true,
+      "relevant": [
+        409,
+        410,
+        430,
+        431
+      ],
+      "rang_erster_relevanter": 1,
+      "hit1": 1,
+      "rr": 1.0,
+      "treffer": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "relevant_unter_kandidaten": 4,
+      "relevante_chunks": [
+        {
+          "id": 409,
+          "rang": 2,
+          "score": 0.3206,
+          "uebergeben": true
+        },
+        {
+          "id": 410,
+          "rang": 3,
+          "score": 0.0313,
+          "uebergeben": false
+        },
+        {
+          "id": 430,
+          "rang": 9,
+          "score": 0.0005,
+          "uebergeben": false
+        },
+        {
+          "id": 431,
+          "rang": 1,
+          "score": 0.9595,
+          "uebergeben": true
+        }
+      ],
+      "dauer_s": 14.71
+    },
+    {
+      "id": 37,
+      "typ": "unbeantwortbar_fremd",
+      "frage": "Wie berechne ich die Umsatzsteuer bei Warenlieferungen an Geschäftskunden in Frankreich?",
+      "bester_score": 0.0001,
+      "anzahl_ausgewaehlt": 0,
+      "auswahl": [],
+      "beantwortbar": false,
+      "korrekt_abgelehnt": true,
+      "dauer_s": 15.92
+    },
+    {
+      "id": 38,
+      "typ": "unbeantwortbar_fremd",
+      "frage": "Welche Kündigungsfristen gelten bei einer betriebsbedingten Kündigung von Beschäftigten mit fünf Jahren Betriebszugehörigkeit?",
+      "bester_score": 0.0003,
+      "anzahl_ausgewaehlt": 0,
+      "auswahl": [],
+      "beantwortbar": false,
+      "korrekt_abgelehnt": true,
+      "dauer_s": 18.49
+    },
+    {
+      "id": 39,
+      "typ": "unbeantwortbar_verwandt",
+      "frage": "Wie hoch darf der Energieverbrauch pro Quadratmeter in unseren Büroräumen höchstens sein, damit wir als energieeffizient gelten?",
+      "bester_score": 0.0013,
+      "anzahl_ausgewaehlt": 8,
+      "auswahl": [
+        {
+          "id": 328,
+          "score": 0.0013,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Beispiele für weiterführende Praxistipps und Tools zu einzelnen Umweltthemen",
+          "relevant": false
+        },
+        {
+          "id": 302,
+          "score": 0.0011,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.3 Umweltfreundliche Arbeitsstätte",
+          "relevant": false
+        },
+        {
+          "id": 175,
+          "score": 0.001,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 9] Monitoringprozess aufbauen",
+          "relevant": false
+        },
+        {
+          "id": 193,
+          "score": 0.001,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": false
+        },
+        {
+          "id": 179,
+          "score": 0.0008,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 9] Monitoringprozess aufbauen",
+          "relevant": false
+        },
+        {
+          "id": 332,
+          "score": 0.0006,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Beispiele für weiterführende Praxistipps und Tools zu einzelnen Umweltthemen",
+          "relevant": false
+        },
+        {
+          "id": 192,
+          "score": 0.0006,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen",
+          "relevant": false
+        },
+        {
+          "id": 303,
+          "score": 0.0003,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "4.3 Umweltfreundliche Arbeitsstätte",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": false,
+      "korrekt_abgelehnt": false,
+      "dauer_s": 21.25
+    },
+    {
+      "id": 40,
+      "typ": "unbeantwortbar_verwandt",
+      "frage": "Wie hoch ist die aktuelle Förderquote der KfW für die Anschaffung einer Photovoltaikanlage in Unternehmen?",
+      "bester_score": 0.0137,
+      "anzahl_ausgewaehlt": 4,
+      "auswahl": [
+        {
+          "id": 326,
+          "score": 0.0137,
+          "quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf",
+          "abschnitt": "Fördermöglichkeiten",
+          "relevant": false
+        },
+        {
+          "id": 81,
+          "score": 0.0047,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[1.] VORWORT",
+          "relevant": false
+        },
+        {
+          "id": 99,
+          "score": 0.0028,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[4.1] VORTEILE DES BETRIEBLICHEN KLIMASCHUTZES",
+          "relevant": false
+        },
+        {
+          "id": 153,
+          "score": 0.0024,
+          "quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf",
+          "abschnitt": "[Schritt 5] Formulierung von Klimaschutzzielen",
+          "relevant": false
+        }
+      ],
+      "beantwortbar": false,
+      "korrekt_abgelehnt": false,
+      "dauer_s": 18.71
+    }
+  ]
+}

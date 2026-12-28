@@ -1,0 +1,406 @@
+[
+{
+  "id": 1,
+  "frage": "Welches Jahr nehmen wir als Basisjahr für die erste Treibhausgasbilanz und was hilft bei der Auswahl?",
+  "thema": "co2-bilanz",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [12], "abschnitte": ["[Schritt 2] Rahmen & Basisjahr festlegen"], "chunk_ids": [130, 131]}
+  ],
+  "begruendung": "Schritt 2 nennt die Leitfragen zur Wahl des Basisjahres (Berichtspflichten, Datengrundlage, Repräsentativität des Geschäftsjahres)."
+},
+{
+  "id": 2,
+  "frage": "Worauf muss ich bei der Auswahl eines Anbieters für den CO2-Ausgleich achten?",
+  "thema": "kompensation",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Kompensation.pdf", "seiten": [1], "abschnitte": ["AUSWAHL DER ANBIETER"], "chunk_ids": [49]}
+  ],
+  "begruendung": "Der Abschnitt zur Anbieterauswahl nennt das Corresponding Adjustment, das Doppelzählungen verhindert."
+},
+{
+  "id": 3,
+  "frage": "Wie sparen wir bei der Personalgewinnung Papier und Reisen ein?",
+  "thema": "personal",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Personalmanagement.pdf", "seiten": [1], "abschnitte": ["RECRUITING"], "chunk_ids": [63]}
+  ],
+  "begruendung": "Der Abschnitt nennt digitale Erstgespräche sowie digitale Bewerbungsunterlagen, Verträge und Personalakten."
+},
+{
+  "id": 4,
+  "frage": "Wie finden wir heraus, wie unsere Beschäftigten zur Arbeit kommen?",
+  "thema": "pendeln",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checklists-Pendeln-Mitarbeitende.pdf", "seiten": [1], "abschnitte": ["ZAHLEN, DATEN, FAKTEN"], "chunk_ids": [69]}
+  ],
+  "begruendung": "Der Abschnitt empfiehlt eine Befragung zu Art und Häufigkeit der Verkehrsmittel und eine jährliche Wiederholung."
+},
+{
+  "id": 5,
+  "frage": "Wann ist im Nachhaltigkeitsbericht eine Beschreibung besser geeignet als eine Kennzahl?",
+  "thema": "berichterstattung",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Nachhaltigkeitsberichte.pdf", "seiten": [2], "abschnitte": ["DATEN SAMMELN"], "chunk_ids": [58]}
+  ],
+  "begruendung": "Der Abschnitt nennt Mitarbeitendenmotivation sowie soziale und ökologische Aktivitäten als Beispiele für qualitative Darstellung."
+},
+{
+  "id": 6,
+  "frage": "Wir sind ein Hotel mit 45 Beschäftigten und haben auf unserer Webseite angekündigt, den Energieverbrauch um 15 Prozent zu senken. Das haben wir nicht geschafft und eine geplante Investition wurde teurer als gedacht. Wie gehen wir damit  um?",
+  "thema": "kommunikation",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Klimaschutz-kommunizieren.pdf", "seiten": [1], "abschnitte": ["GLAUBWÜRDIGKEIT"], "chunk_ids": [40]}
+  ],
+  "begruendung": "Der Abschnitt behandelt verfehlte Reduktionen und Kostenhürden und empfiehlt offene Kommunikation (Greenwashing-Risiko)."
+},
+{
+  "id": 7,
+  "frage": "Wer sollte im Klimateam unseres Betriebs vertreten sein?",
+  "thema": "klimateam",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Gruenes-Team.pdf", "seiten": [1], "abschnitte": ["KOORDINATION"], "chunk_ids": [32]}
+  ],
+  "begruendung": "Der Abschnitt fordert Mitwirkende aus allen Bereichen und möglichst allen Unternehmensebenen."
+},
+{
+  "id": 8,
+  "frage": "Welche Zahlen aus unserem Betrieb brauche ich, um der Geschäftsführung ein Klimaschutzvorhaben vorzuschlagen?",
+  "thema": "geschaeftsfuehrung",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Checkliste-Geschaeftsfuehrung-ueberzeugen.pdf", "seiten": [1], "abschnitte": ["ZAHLEN, DATEN, FAKTEN"], "chunk_ids": [27]}
+  ],
+  "begruendung": "Der Abschnitt nennt klimaschädliche Bereiche, erste Verbesserungsideen mit Kosten und Aufwand sowie mögliche Einsparungen."
+},
+{
+  "id": 9,
+  "frage": "Wir sind ein wachsendes Softwareunternehmen und setzen seit einem Jahr Klimaschutzmaßnahmen um. In dieser Zeit hat sich unsere Belegschaft verdoppelt. Woran sehen wir, ob die Maßnahmen wirken, und wie gehen wir dabei mit dem Wachstum um?",
+  "thema": "monitoring",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [22], "abschnitte": ["[Schritt 9] Monitoringprozess aufbauen"], "chunk_ids": [170, 171, 172, 173]}
+  ],
+  "begruendung": "Schritt 9 unterscheidet absolute und relative KPI und empfiehlt absolute Reduktionswirkungen wegen der Verzerrung bei Wachstum."
+},
+{
+  "id": 10,
+  "frage": "Gibt es Förderprogramme zum Umweltschutz?",
+  "thema": "foerderung",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [24], "abschnitte": ["Fördermöglichkeiten"], "chunk_ids": [324]}
+  ],
+  "begruendung": "Der Abschnitt nennt die Förderdatenbank mit Programmen von Bund, Ländern und EU."
+},
+{
+  "id": 11,
+  "frage": "Wie führen wir eine Wesentlichkeitsanalyse für unsere Treibhausgasbilanz durch? Wen befragen wir, nach welchen Kriterien bewerten wir die Emissionskategorien, und was machen wir mit den Kategorien, die als nicht wesentlich gelten?",
+  "thema": "wesentlichkeitsanalyse",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [13], "abschnitte": ["[Schritt 3] Wesentlichkeitsanalyse"], "chunk_ids": [132, 133, 134, 135]}
+  ],
+  "begruendung": "Schritt 3 beschreibt Ziel, Befragte, die beiden Bewertungskriterien, den Umgang mit unwesentlichen Kategorien und die Abgrenzung zur CSRD-Wesentlichkeitsanalyse."
+},
+{
+  "id": 12,
+  "frage": "Wie geht es mit dem Klimamanagement weiter, nachdem wir alle Schritte einmal durchlaufen haben? Welche Schritte wiederholen sich in den Folgejahren, und wie viel Aufwand bedeutet das für uns?",
+  "thema": "kontinuierliches_klimamanagement",
+  "typ": "direkt",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [28, 29], "abschnitte": ["[5.6] KONTINUIERLICHES KLIMAMANAGEMENT"], "chunk_ids": [201, 202, 203, 204, 205]}
+  ],
+  "begruendung": "Der Abschnitt 5.6 beschreibt den achtstufigen Kreislauf des fortlaufenden Klimamanagements und den dafür nötigen Aufwand; die Antwort umfasst den ganzen Abschnitt."
+},
+{
+  "id": 13,
+  "frage": "Nach welchen Kriterien legen wir fest, ob Beschäftigte auf Dienstreisen Bahn, Flugzeug oder Auto nutzen?",
+  "thema": "mobilität",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "230505_Checkliste-Reiserichtlinie-1.pdf", "seiten": [1], "abschnitte": ["WAHL DES TRANSPORTMITTELS"], "chunk_ids": [11]}
+  ],
+  "begruendung": "Der Abschnitt nennt Regelungen nach Distanz, Dauer oder Kostenobergrenze sowie eine Transportmittel-Hierarchie (Dokument sagt Geschäftsreisen)."
+},
+{
+  "id": 14,
+  "frage": "Welche Maßnahmen senken den Energiebedarf unseres Bürogebäudes und der Heizung?",
+  "thema": "energie",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [19], "abschnitte": ["4.3 Umweltfreundliche Arbeitsstätte"], "chunk_ids": [302]},
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [13], "abschnitte": ["1.2 Umweltschutz und Betriebsprozesse (Strategie nach innen)"], "chunk_ids": [270]}
+  ],
+  "begruendung": "Punkt 4.3 nennt Maßnahmen an der Gebäudehülle, effiziente Wärmeerzeugung und bedarfsgerechte Steuerung (Dokument sagt Energieeffizienz in den Gebäuden)."
+},
+{
+  "id": 15,
+  "frage": "Welche Berliner Stelle berät uns kostenlos zur Umstellung auf einen Elektro-Fuhrpark und zur Ladeinfrastruktur?",
+  "thema": "beratung_berlin",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf", "seiten": [5], "abschnitte": ["Berliner Agentur für Elektromobilität eMO"], "chunk_ids": [421]}
+  ],
+  "begruendung": "Die eMO berät kostenfrei zu Ladeinfrastruktur und Flottenelektrifizierung (Dokument sagt Elektrifizierung von Flotten)."
+},
+{
+  "id": 16,
+  "frage": "Wie können wir auf dem Firmengelände und an den Gebäuden etwas für die Artenvielfalt tun?",
+  "thema": "biodiversität",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [13], "abschnitte": ["1.4 Sichtbarer Einsatz für den Umweltschutz"], "chunk_ids": [274]},
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [19], "abschnitte": ["4.3 Umweltfreundliche Arbeitsstätte"], "chunk_ids": [302]}
+  ],
+  "begruendung": "Punkt 1.4 nennt Insektenhotels, Kleinbiotope und Gebäudebegrünung, Punkt 4.3 die Begrünung von Dächern und Betriebsgelände (Dokument sagt Biodiversität)."
+},
+{
+  "id": 17,
+  "frage": "Müssen die Ordner aus der Cloud lokal auf unseren Rechnern gespeichert sein?",
+  "thema": "datenmüll",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "02_Checkliste-Datenmuell.pdf", "seiten": [2], "abschnitte": ["SYNCHRONISATION"], "chunk_ids": [5]}
+  ],
+  "begruendung": "Der Abschnitt empfiehlt, die automatische Ordnersynchronisation zu deaktivieren, wenn der Online-Zugriff ausreicht."
+},
+{
+  "id": 18,
+  "frage": "Wir möchten unsere restlichen Emissionen über ein Projekt im Ausland ausgleichen. Welche Anforderungen sollte so ein Projekt erfüllen?",
+  "thema": "kompensation",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "Checkliste-Kompensation.pdf", "seiten": [2], "abschnitte": ["AUSWAHL DER PROJEKTE"], "chunk_ids": [50]}
+  ],
+  "begruendung": "Die Frage umschreibt die Zusätzlichkeit, die der Abschnitt als Qualitätskriterium nennt."
+},
+{
+  "id": 19,
+  "frage": "Mit welchen Kosten für CO2 müssen Unternehmen künftig rechnen?",
+  "thema": "co2-preis",
+  "typ": "vokabular",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [5], "abschnitte": ["[4.1] VORTEILE DES BETRIEBLICHEN KLIMASCHUTZES"], "chunk_ids": [97]}
+  ],
+  "begruendung": "Der Abschnitt nennt 55–65 Euro/t (2024), bis zu 126 Euro/t 2030 und 400 Euro/t 2050 (Dokument sagt CO2-Bepreisung)."
+},
+{
+  "id": 20,
+  "frage": "Wir führen einen Malereibetrieb mit 15 Beschäftigten, betreiben sechs Transporter und kaufen Farben sowie Material bei mehreren Großhändlern ein. Wir möchten erstmals unsere Treibhausgasemissionen bilanzieren und fragen uns, ob wir die vorgelagerten Emissionen der eingekauften Produkte von Beginn an erfassen müssen. Wie sollten wir vorgehen?",
+  "thema": "co2-bilanz",
+  "typ": "situation",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [12], "abschnitte": ["[Schritt 2] Rahmen & Basisjahr festlegen"], "chunk_ids": [129]},
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [13], "abschnitte": ["[Schritt 3] Wesentlichkeitsanalyse"], "chunk_ids": [132, 133]}
+  ],
+  "begruendung": "Schritt 2: Scope 1 und 2 verpflichtend, Scope 3 optional aber empfohlen; Schritt 3: Aufwand auf wesentliche Emissionen konzentrieren."
+},
+{
+  "id": 21,
+  "frage": "Wir betreiben einen Metallbetrieb mit 40 Beschäftigten und beliefern ein Großunternehmen, das von uns einen Nachweis über die Beachtung von Sorgfaltspflichten in der Lieferkette verlangt. Wir wissen nicht, ob wir selbst vom Lieferkettengesetz erfasst sind und wie wir die Einhaltung belegen können. Wie sollten wir vorgehen?",
+  "thema": "lieferkette",
+  "typ": "situation",
+  "erwartet": [
+    {"quelle": "check_faire_lieferkette_A_3_7_web.pdf", "seiten": [11], "abschnitte": ["1.3 Risiken in der Lieferkette ermitteln"], "chunk_ids": [381, 383]},
+    {"quelle": "check_faire_lieferkette_A_3_7_web.pdf", "seiten": [12], "abschnitte": ["2.1 Präventions- und Abhilfemaßnahmen sowie Verbesserungsprozesse zu den Sorgfaltspflichten* im eigenen Betrieb organisieren"], "chunk_ids": [386, 387]}
+  ],
+  "begruendung": "Punkt 1.3: Prüfung, ob man Lieferant eines erfassten Unternehmens ist; Punkt 2.1: Erklärung und OM-Zeichen als Nachweis."
+},
+{
+  "id": 22,
+  "frage": "Wir sind eine Eventagentur in Berlin mit neun Beschäftigten und möchten zunächst eine öffentliche Selbstverpflichtung zum nachhaltigen Wirtschaften eingehen. Welches Angebot passt dazu und was erhalten wir als Einführung?",
+  "thema": "veranstaltungen_berlin",
+  "typ": "situation",
+  "erwartet": [
+    {"quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf", "seiten": [8], "abschnitte": ["visitBerlin – „Sustainable Berlin Commitment“ für die Veranstaltungs- und Tourismusbranche"], "chunk_ids": [430]}
+  ],
+  "begruendung": "Der Eintrag ordnet das Commitment als Einstiegsangebot mit elf Leitsätzen, Leitfaden und Informationsveranstaltung ein."
+},
+{
+  "id": 23,
+  "frage": "Für unsere beiden Lagerstandorte haben wir Hitze und Starkregen bereits als Risiken bewertet und Anpassungsziele beschlossen. Wie halten wir jetzt fest, wer welche Vorkehrungen bis wann umsetzt?",
+  "thema": "klimawandel_anpassung",
+  "typ": "situation",
+  "erwartet": [
+    {"quelle": "Checkliste-Anpassung-an-Klimawandel.pdf", "seiten": [2], "abschnitte": ["PLANUNG ANPASSUNGSMASSNAHMEN"], "chunk_ids": [21]}
+  ],
+  "begruendung": "Der Abschnitt beschreibt einen Aktionsplan mit Aufgaben, Verantwortlichen und Fristen."
+},
+{
+  "id": 24,
+  "frage": "Für unsere erste CO2-Bilanz haben wir für die Produktion genaue Zählerstände, für zugekaufte Leistungen aber nur grobe Schätzwerte. Welche Daten sind uns lieber, und wo lohnt sich zusätzlicher Aufwand für genauere Werte besonders?",
+  "thema": "co2-bilanz",
+  "typ": "situation",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [14], "abschnitte": ["[Schritt 4] Datenerhebung"], "chunk_ids": [139, 140, 141]}
+  ],
+  "begruendung": "Der Leitfaden nennt den Vorrang von Primärdaten und genauere Erhebung besonders bei wesentlichen Emissionskategorien."
+},
+{
+  "id": 25,
+  "frage": "Wie arbeite ich Schritt für Schritt mit dem Check zum betrieblichen Umweltschutz? Was ist in den drei Schritten jeweils zu tun, und wie lange dauert die Bearbeitung?",
+  "thema": "check_anleitung",
+  "typ": "meta",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [8], "abschnitte": ["Wie können Sie den Check nutzen?"], "chunk_ids": [245, 246, 247, 248, 249]}
+  ],
+  "begruendung": "Die Nutzungsanleitung auf S. 8 beschreibt Starthilfe, die drei Schritte (Handlungsbedarf, Maßnahmenplan, Selbsterklärung) und den Zeitbedarf von 45 bis 60 Minuten."
+},
+{
+  "id": 26,
+  "frage": "Wie lange dauert es, den Check zur fairen Lieferkette durchzuarbeiten?",
+  "thema": "check_anleitung",
+  "typ": "meta",
+  "erwartet": [
+    {"quelle": "check_faire_lieferkette_A_3_7_web.pdf", "seiten": [8], "abschnitte": ["Wie kann mit dem Check gearbeitet werden?"], "chunk_ids": [367]}
+  ],
+  "begruendung": "Die Nutzungsanleitung nennt 30 bis 45 Minuten für den kompletten Selbstbewertungscheck."
+},
+{
+  "id": 27,
+  "frage": "Wie lässt sich der Leitfaden zum Klimamanagement auf mehrere Workshops aufteilen, und wie viel Zeit sollten wir insgesamt einplanen?",
+  "thema": "leitfaden_aufbau",
+  "typ": "meta",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [4], "abschnitte": ["[3.3] IM WORKSHOPFORMAT ZUM KLIMAMANAGEMENT"], "chunk_ids": [93, 94]},
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [6], "abschnitte": ["[4.3] BEGLEITUNG DER UNTERNEHMEN"], "chunk_ids": [103, 104]}
+  ],
+  "begruendung": "Die Abschnitte nennen die drei Workshops THG-Bilanz & Klimaschutzziele, Klimaschutzmaßnahmen sowie Evaluation & Kommunikation und den Zeitbedarf für die Umsetzung."
+},
+{
+  "id": 28,
+  "frage": "Wir sind ein kleines Unternehmen und möchten freiwillig einen Nachhaltigkeitsbericht erstellen. Welche Standards gibt es, was ist speziell für kleine und mittlere Unternehmen gedacht, und welche kostenlose Unterstützung gibt es beim Erstellen des Berichts?",
+  "thema": "nachhaltigkeitsbericht",
+  "typ": "mehrere_dokumente",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [33, 34], "abschnitte": ["[6.2] NACHHALTIGKEITSBERICHTERSTATTUNG"], "chunk_ids": [221, 222, 223, 224, 225]},
+    {"quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf", "seiten": [8], "abschnitte": ["Deutsche Nachhaltigkeitskodex"], "chunk_ids": [433]}
+  ],
+  "begruendung": "Der Leitfaden nennt freiwillige Standards (GRI, IFRS, UN Global Compact, DNK, EMAS) und das VSME-Rahmenwerk für KMU; die Berliner Übersicht beschreibt das Unterstützungsangebot des DNK."
+},
+{
+  "id": 29,
+  "frage": "Wer sollte in unserem Unternehmen für den Klimaschutz zuständig sein? Wie legen wir Rollen und Aufgaben fest, und wie verankern wir diese in Stellenbeschreibungen und Arbeitsanweisungen?",
+  "thema": "zuständigkeiten",
+  "typ": "mehrere_dokumente",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [4], "abschnitte": ["[3.1] BEVOR ES LOSGEHT"], "chunk_ids": [88, 92]},
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [9], "abschnitte": ["[Schritt 1] Vorbereitung: Aufgabenzuständigkeit & Kontextanalyse"], "chunk_ids": [112]},
+    {"quelle": "Checkliste-Gruenes-Team.pdf", "seiten": [1], "abschnitte": ["TEAMLEITUNG"], "chunk_ids": [34]},
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [18], "abschnitte": ["4.1 Verantwortungsbereiche und Arbeitsanweisungen mit integriertem Umweltschutz"], "chunk_ids": [298]}
+  ],
+  "begruendung": "Leitfaden (3.1, Schritt 1), Checkliste Grünes Team (Teamleitung) und OM-Check Umweltschutz (4.1) beschreiben Verantwortliche und Aufgabenfestlegung."
+},
+{
+  "id": 30,
+  "frage": "Wie können wir unsere Beschäftigten über unsere Klimaschutzziele und bisherigen Fortschritte informieren? Welche Kanäle und Maßnahmen eignen sich dafür?",
+  "thema": "kommunikation",
+  "typ": "mehrere_dokumente",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [31], "abschnitte": ["[6.1] INTERNE & EXTERNE KOMMUNIKATION"], "chunk_ids": [208, 209, 210, 211]},
+    {"quelle": "Checkliste-Personalmanagement.pdf", "seiten": [1], "abschnitte": ["TRANSPARENZ"], "chunk_ids": [64]},
+    {"quelle": "Checkliste-Klimaschutz-kommunizieren.pdf", "seiten": [1], "abschnitte": ["KOMMUNIKATIONSKANÄLE"], "chunk_ids": [41]}
+  ],
+  "begruendung": "Leitfaden, Checkliste Personalmanagement und Checkliste Klimaschutz kommunizieren nennen Intranet, Newsletter, Teammeetings und weitere Wege."
+},
+{
+  "id": 31,
+  "frage": "Auf welche Nachweise soll ich laut Punkt 4.2 im Check zum betrieblichen Umweltschutz bei externen Beauftragten achten?",
+  "thema": "umweltrecht",
+  "typ": "nummer",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [19], "abschnitte": ["4.2 Kompetenzen zum Umweltschutz absichern"], "chunk_ids": [301]}
+  ],
+  "begruendung": "Innerhalb des mehrseitigen Punkts 4.2 stehen die Nachweise (Zertifizierungen, Referenzen, Fachvereinigungen, Qualitätsdatenbanken) auf S. 19."
+},
+{
+  "id": 32,
+  "frage": "Im Check zur fairen Lieferkette geht es unter Punkt 3.4 um kritische Geschäftspartner. Wie sollen wir mit solchen Geschäftspartnern umgehen?",
+  "thema": "lieferkette",
+  "typ": "nummer",
+  "erwartet": [
+    {"quelle": "check_faire_lieferkette_A_3_7_web.pdf", "seiten": [15], "abschnitte": ["3.4 Menschenrechte bei Geschäftspartnern"], "chunk_ids": [398, 399]}
+  ],
+  "begruendung": "Punkt 3.4 nennt Merkmale kritischer Partner und die Suche nach anderen Geschäftspartnern."
+},
+{
+  "id": 33,
+  "frage": "Welche Formen der Instandhaltung werden unter Punkt 6.1 im Check zum betrieblichen Umweltschutz unterschieden?",
+  "thema": "instandhaltung",
+  "typ": "nummer",
+  "erwartet": [
+    {"quelle": "check_betrieblicher_umweltschutz_A_3_6_web.pdf", "seiten": [22], "abschnitte": ["6.1 Instandhaltung und Wartung"], "chunk_ids": [319]}
+  ],
+  "begruendung": "Punkt 6.1 unterscheidet korrektive und präventive, vorausschauende Instandhaltung."
+},
+{
+  "id": 34,
+  "frage": "Wir sind ein Verpackungshersteller und haben in unserer Produktionshalle die Beleuchtung auf LED umgestellt. Gleichzeitig laufen aber auch weniger Maschinenstunden. Wie können wir die jährliche CO2-Einsparung durch die neuen Leuchten abschätzen?",
+  "thema": "energie",
+  "typ": "beispiel",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [25, 26], "abschnitte": ["[Schritt 10] Evaluation der umgesetzten Klimaschutzmaßnahmen"], "chunk_ids": [191, 192, 193, 194]}
+  ],
+  "begruendung": "Das LED-Beispiel (S. 25) zeigt die Berechnung, S. 26 die Abschätzung je ausgetauschtem Leuchtmittel bei unklarer Zuordnung des Verbrauchs."
+},
+{
+  "id": 35,
+  "frage": "Im Leitfaden gibt es ein Beispiel, in dem unter anderem Ökostrom, eine eigene Solaranlage und das Beheben von Druckluft-Leckagen bewertet werden. Wir erwägen dieselben Maßnahmen. Können wir die dortige Reihenfolge einfach übernehmen?",
+  "thema": "maßnahmenpriorisierung",
+  "typ": "beispiel",
+  "erwartet": [
+    {"quelle": "Leitfaden-Klimamanagement-in-Unternehmen.pdf", "seiten": [21], "abschnitte": ["[Schritt 7] Ableitung von Klimaschutzmaßnahmen"], "chunk_ids": [164, 166]}
+  ],
+  "begruendung": "Der Abschnitt weist darauf hin, dass dieselben Maßnahmen je nach Betrieb unterschiedlich bewertet werden; die Reihenfolge ist nur ein Beispiel."
+},
+{
+  "id": 36,
+  "frage": "Gibt es in Berlin Bündnisse, denen sich Unternehmen anschließen können?",
+  "thema": "beratung_berlin",
+  "typ": "tabelle",
+  "erwartet": [
+    {"quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf", "seiten": [2], "abschnitte": ["Übersicht"], "chunk_ids": [409, 410]},
+    {"quelle": "Übersicht Nachhaltigkeit ZZ Berlin.pdf", "seiten": [8], "abschnitte": ["Aktionsbündnis Fairer Handel", "visitBerlin – „Sustainable Berlin Commitment“ für die Veranstaltungs- und Tourismusbranche"], "chunk_ids": [430, 431]}
+  ],
+  "begruendung": "Die Übersichtstabelle (S. 2) markiert in der Spalte Bündnis nur das Aktionsbündnis Fairer Handel und das Sustainable Berlin Commitment; beide sind auf S. 8 beschrieben."
+},
+{
+  "id": 37,
+  "frage": "Wie berechne ich die Umsatzsteuer bei Warenlieferungen an Geschäftskunden in Frankreich?",
+  "thema": "steuern",
+  "typ": "unbeantwortbar_fremd",
+  "erwartet": [],
+  "begruendung": "Steuerrecht gehört nicht zu den Themen der Dokumente."
+},
+{
+  "id": 38,
+  "frage": "Welche Kündigungsfristen gelten bei einer betriebsbedingten Kündigung von Beschäftigten mit fünf Jahren Betriebszugehörigkeit?",
+  "thema": "arbeitsrecht",
+  "typ": "unbeantwortbar_fremd",
+  "erwartet": [],
+  "begruendung": "Arbeitsrechtliche Kündigungsfristen werden in keinem Dokument behandelt."
+},
+{
+  "id": 39,
+  "frage": "Wie hoch darf der Energieverbrauch pro Quadratmeter in unseren Büroräumen höchstens sein, damit wir als energieeffizient gelten?",
+  "thema": "energie",
+  "typ": "unbeantwortbar_verwandt",
+  "erwartet": [],
+  "begruendung": "Energiekennzahlen werden nur als mögliche KPI erwähnt, Richt- oder Grenzwerte für Büros fehlen."
+},
+{
+  "id": 40,
+  "frage": "Wie hoch ist die aktuelle Förderquote der KfW für die Anschaffung einer Photovoltaikanlage in Unternehmen?",
+  "thema": "foerderung",
+  "typ": "unbeantwortbar_verwandt",
+  "erwartet": [],
+  "begruendung": "KfW und BAFA werden als Förderbanken genannt, Förderquoten oder Konditionen nicht."
+}
+]
